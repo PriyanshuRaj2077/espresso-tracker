@@ -1,0 +1,29 @@
+# Java / JVM
+*.class
+target/
+build/
+out/
+.gradle/
+
+# JS / TS / React
+node_modules/
+dist/
+.next/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C / C++ / Rust / Go
+*.exe
+*.o
+*.out
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
