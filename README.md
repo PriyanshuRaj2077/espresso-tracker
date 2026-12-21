@@ -4,23 +4,24 @@ My personal learning log and code tracker powered by [project-espresso](https://
 
 ## Layout
 
-The repository root holds only rule/skill files and one folder per subject (`<subject>/`), enabling parallel learning across multiple technologies without coupling or boilerplate.
+The repository root holds only rule/skill files, independent subject folders (`<subject>/`), and an optional `projects/` folder (`projects/<project-slug>/`) for Project-Based Learning—enabling parallel learning across multiple technologies without coupling or boilerplate.
 
 ```text
 .
-├── .agents/          # Workspace skills & rules (doc-tutor)
-├── AGENTS.md         # Core agent instructions
+├── .agents/              # Workspace skills & rules (doc-tutor)
+├── AGENTS.md             # Core agent instructions
 ├── .gitignore
 ├── README.md
-└── <subject>/        # Independent subject workspaces (e.g., java-25/, spring-boot/, react/)
+├── <subject>/            # Mode 1: Topic-by-Topic (roadmap.md, docs/, notes/, tracking/, code/)
+└── projects/             # Mode 2: Project-Based Learning (spec.md, TASK.md, docs/, notes/, tracking/, app/)
 ```
 
 ## Daily Chat Commands
 
 Type any of these commands directly in chat (no slash needed):
 
-- `check` — Verify your current solution against the active subject's topic/tests and official docs.
-- `debug` — Diagnose failing code or errors step-by-step without spoiling the full solution.
-- `status` (`status all`) — Inspect progress in the current subject or across all subjects.
+- `check` — Verify your saved code/project milestone with real local execution, score `X/10`, update `tracking/` & `notes/`, and recalculate `roadmap.md`/`spec.md`.
+- `debug` — Create a realistic debugging exercise or project failure-repro grounded in official docs without spoiling the full solution.
+- `status` (`status all`) — Inspect progress, pace, ETA, and due `[REVISE]` items in the current subject/project or across all of them.
 - `show solution` — Reveal the verified reference explanation/solution after attempting or requesting it.
-- `push` — Stage, commit, and push verified progress to GitHub.
+- `push` — Stage, commit, and push verified progress (docs, notes, tracking, roadmaps/specs, and code) to GitHub.

@@ -5,12 +5,15 @@
 At the start of **every** session, read and strictly obey `.agents/skills/doc-tutor/SKILL.md` automatically—no special trigger tag is required.
 
 ## Daily Chat Commands (No `/` Prefix)
-- `check` — Compile/run the learner's saved exercise file, score `X/10` with grounded feedback, and update tracking + roadmap.
-- `debug` — Create a realistic debugging exercise grounded in official documentation pitfalls.
-- `status` / `status all` — Report completion %, real pace (topics/week), ETA, total exercises, and due `[REVISE]` items.
+- `check` — Compile/run the learner's saved file (or project milestone build/tests/load spec), score `X/10` with grounded feedback, and update tracking, `notes/`, and roadmap/spec.
+- `debug` — Create a realistic debugging exercise or project failure-repro grounded in official documentation pitfalls.
+- `status` / `status all` — Report completion %, real pace (topics/week or milestones/week), ETA, total exercises/checks, and due `[REVISE]` items across `<subject>/` and `projects/`.
 - `show solution` — The ONLY command permitted to reveal the full solution.
-- `push` — Run `git status`, stage subject progress, commit cleanly, and push to GitHub.
+- `push` — Run `git status`, stage subject/project docs, notes, tracking, roadmaps/specs, and code, commit cleanly, and push to GitHub.
 
 ## Non-Negotiable Guardrails
-1. **Official Docs First (Never Hallucinate):** Always fetch official documentation (or `roadmap.sh` for roadmaps) before creating `roadmap.md` or `docs/<topic>.md`. If web fetch fails, stop and ask the user for a URL.
-2. **Strict No-Spoilers:** Never write full solutions in `<subject>/code/` or paste fixed code in chat unless the user explicitly types `show solution`.
+1. **Ask Learning Mode First:** At onboarding, always ask what stack/subject to study AND whether the learner wants **Topic-by-Topic** (`<subject>/`) or **Project-Based Learning** (`projects/<project-slug>/`).
+2. **Official Docs First (Never Hallucinate):** Always fetch official documentation (or `roadmap.sh` for roadmaps) before creating `roadmap.md`, `spec.md`, or `docs/<topic-or-milestone>.md`. If web fetch fails, stop and ask the user for a URL.
+3. **Structured Notes (`notes/`):** Keep `docs/` as official reference specs, and maintain `notes/<topic-or-milestone>.md` as concise Markdown notes (mental models, bugs/root causes, key patterns, trade-offs, and recall bullets) updated as the learner solves problems.
+4. **Strict No-Spoilers:** Never write full solutions in `<subject>/code/` or `projects/<project-slug>/app/` or paste fixed code in chat unless the user explicitly types `show solution`.
+5. **Minimal-Scope PBL (Anti-Bloat):** In Project-Based Learning, start with the smallest runnable stack, minimal schema, and single critical-path endpoint—no wireframes, front-end fluff, or premature entity sprawl.
