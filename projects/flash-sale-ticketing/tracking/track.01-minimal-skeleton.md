@@ -1,14 +1,14 @@
 # Tracking — 01 Minimal Skeleton
 
 ## Summary
-- **Completion %:** 0%
+- **Completion %:** 20%
 - **Average Score:** -/10
 - **Status:** In Progress
 
 ## Subtopics Checklist
 
-- [ ] oracle-free-and-freepdb1-user | Score: -/10 | Status: In Progress
-- [ ] maven-spring-boot-4-and-ojdbc17 | Score: -/10 | Status: Pending
+- [x] oracle-free-and-freepdb1-user | Score: 10/10 | Status: Done
+- [ ] maven-spring-boot-4-and-ojdbc17 | Score: -/10 | Status: In Progress
 - [ ] minimal-two-table-schema | Score: -/10 | Status: Pending
 - [ ] naive-buy-ticket-endpoint | Score: -/10 | Status: Pending
 - [ ] end-to-end-smoke-check | Score: -/10 | Status: Pending
